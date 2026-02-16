@@ -1,6 +1,6 @@
 {
   "name": "@boxicons/js",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vanilla JavaScript library for Boxicons with tree-shaking support",
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
