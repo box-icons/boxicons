@@ -1,3 +1,27 @@
+<p align="center"><a href="https://boxicons.com"><img src="https://boxicons.com/apple-icon.png" width="64" alt="Boxicons"></a></p>
+
+# Boxicons
+
+**High quality icons for websites and apps.** Boxicons v4 has 2,141 icons drawn on a 24px grid: 1,789 icons in each of 7 packs (Basic, Filled, Duotone, Duotone Solid, Duotone Mix, Stroke, Stroke Duotone) plus 352 brand logos, in 7 corner styles and 5 weights.
+
+- **Free:** 3,800+ icons (Basic, Filled and Brands, Regular style) for personal and commercial projects. No credit required. [Boxicons Free Licence](https://boxicons.com/pages/free-licence)
+- **Pro:** every pack, style and weight (200,000+ variations), animated icons, badges and slashes, and your own icon library. [Pricing](https://boxicons.com/pricing)
+- **AI agents:** connect Claude, Cursor, VS Code or Codex to the [Boxicons MCP server](https://boxicons.com/mcp) (`https://mcp.boxicons.com/mcp`) to find icons and write the code.
+
+| Package | Install |
+| --- | --- |
+| React | `npm install @boxicons/react` |
+| Vue | `npm install @boxicons/vue` |
+| Svelte | `npm install @boxicons/svelte` |
+| JavaScript (this repo) | `npm install @boxicons/js` |
+| Icon font, CLI, plugins | [docs.boxicons.com](https://docs.boxicons.com) |
+
+> The old unscoped `boxicons` npm package (v2) is no longer updated. Use the `@boxicons/*` packages above.
+
+Browse icons: [boxicons.com/icons](https://boxicons.com/icons) · Docs: [docs.boxicons.com](https://docs.boxicons.com) · Compare: [vs Lucide](https://boxicons.com/compare/lucide), [vs Phosphor](https://boxicons.com/compare/phosphor)
+
+---
+
 # @boxicons/js
 
 JavaScript library for Boxicons with full tree-shaking support. Inspired by [Lucide](https://lucide.dev/guide/packages/lucide).
@@ -309,4 +333,4 @@ getIcons({ icons });
 
 ## License
 
-MIT
+The code in this repository is MIT licensed (see [LICENSE](LICENSE)). The icons are not: the free icons are under the [Boxicons Free Licence](https://boxicons.com/pages/free-licence) and Pro icons under the [Boxicons Pro Licence](https://boxicons.com/pages/licence).
